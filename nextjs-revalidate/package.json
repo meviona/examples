@@ -1,0 +1,9 @@
+{
+  "name": "meviona-nextjs-revalidate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test lib/meviona-webhook.test.ts"
+  },
+  "engines": { "node": ">=22.18" }
+}

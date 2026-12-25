@@ -1,0 +1,10 @@
+{
+  "name": "meviona-storefront-graphql",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node list-products.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}

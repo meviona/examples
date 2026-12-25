@@ -1,0 +1,8 @@
+{
+  "description": "HMAC-SHA256 of `${timestamp}.${body}` keyed with secret, sent as `sha256=<hex>` in X-Meviona-Signature. `now` is a clock inside the 300 s window.",
+  "secret": "test-secret",
+  "timestamp": "1797672600",
+  "now": 1797672660,
+  "body": "{\"id\": \"6f1d2c3e-8a4b-4c1f-9e2d-7b5a4c3d2e1f\", \"event_type\": \"product_updated\", \"timestamp\": \"2026-12-19T09:30:00.123456+00:00\", \"version\": \"1.0\", \"data\": {\"product_id\": \"01a2328d-678b-7456-abf2-4138997a3ce0\", \"name\": \"Canvas Tote\", \"slug\": \"canvas-tote\", \"is_published\": true, \"product_type_id\": \"01a2328d-66e0-71df-817d-5c1af7a1b7aa\"}}",
+  "signature": "sha256=c623c9aaa08a8f900c3046ec1abe96955dfeaea038d66bd8b21dca9c0584d49c"
+}
