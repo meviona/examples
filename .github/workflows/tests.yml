@@ -1,0 +1,41 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Webhook verify (Node)
+        run: node --test
+        working-directory: webhook-verify/node
+      - name: Webhook verify (Python)
+        run: python3 -m unittest
+        working-directory: webhook-verify/python
+      - name: Webhook verify (PHP)
+        run: php test.php
+        working-directory: webhook-verify/php
+      - name: Next.js revalidate
+        run: npm test
+        working-directory: nextjs-revalidate
+      - name: Storefront GraphQL
+        run: node --test
+        working-directory: storefront-graphql
+      - name: OAuth2
+        run: node --test
+        working-directory: oauth2

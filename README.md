@@ -1,5 +1,7 @@
 # Meviona examples
 
+[![tests](https://github.com/meviona/examples/actions/workflows/tests.yml/badge.svg)](https://github.com/meviona/examples/actions/workflows/tests.yml)
+
 Meviona is a hosted platform with a ready-made admin that runs the backend of a business's website: products, orders, content, customers and their team. Developers build their own sites and apps on its APIs, and these are small, runnable examples of doing that.
 
 | Example | What it shows | Guide |
