@@ -31,4 +31,4 @@ In the admin, open **SSO & OAuth → OAuth2 Clients** and create a client with:
 - The authorize endpoint draws no page. A `GET` answers JSON (client name, scope, state) for a consent screen, and the consent screen approves with a `POST` to the same address plus `approved=true`. The backend then redirects to your `redirect_uri` with `code` and `state`, or with `error=access_denied`.
 - A code works once and expires after 10 minutes.
 - Store the new refresh token on every refresh: the old one stops working at once, and presenting a used one again revokes every token of that client for that person.
-- The storefront and admin GraphQL APIs don't take OAuth2 tokens.
+- The storefront GraphQL API accepts a person's token that carries the `storefront` scope, as that person's session (queries yes; mutations are refused unless allowed). The admin GraphQL API doesn't take OAuth2 tokens.
